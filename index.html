@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple To-Do</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Simple To‑Do</h1>
+    <form id="todo-form">
+      <input id="todo-input" type="text" placeholder="Add a new task..." autocomplete="off" />
+      <button type="submit">Add</button>
+    </form>
+
+    <ul id="todo-list" aria-live="polite"></ul>
+
+    <div class="footer">
+      <button id="clear-completed">Clear completed</button>
+      <button id="clear-all">Clear all</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
